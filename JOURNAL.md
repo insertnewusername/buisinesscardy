@@ -3,7 +3,7 @@ title: "My Cardy"
 github: "https://github.com/insertnewusername/buisinesscardy/"
 description: "A business card about me! May or may not try use it in the future to get a j*b"
 created_at: "2026-09-03"
-total_time: "5h 3m"
+total_time: "6h 3m"
 ---
 
 # September 3, 2026
@@ -58,3 +58,20 @@ I got kinda impatient, skipped drc so I could see how ordering would go. Used EN
 ![](https://fabricate.hackclub-assets.com/1d83c096f225a996c80693fa51cc28001d55284266764ac65affb53617fc5d9e/image-png/Screenshot%202026-12-12%20190050.png)
 
 **Total time spent: 3h**
+
+# December 12, 2026 (entry 2): Polishing and finishing touches
+<!-- fabricate:entry 6005 -->
+
+## Polishing
+
+Wanted to make the card look better, but it was kinda hard because I thought the card already looked pretty nice. 
+
+So decided to add a pill where the components (resistors etc) were, kinda reminded me of dynamic island from like iphones, wanted to add more, but didn't know where to, decided to keep it like that. Also added like 3 stripes instead of 1, but changed to 2 cuz i thought 3 was a bit overs.
+
+Spent way too much time thinking than actually acting tho, ig imagination does take time
+
+![](https://fabricate.hackclub-assets.com/11b4f640ec75bb5eb275a9ff3ff07dbf8cfdcb193ed35d91dfe7750e2f1d9703/image-png/Screenshot%202026-12-12%20195820.png)
+![](https://fabricate.hackclub-assets.com/cb8f213eab161e8ae7b8d12d27b79e7201f700a04fe9678feeaeeac91d458438/image-png/Screenshot%202026-12-12%20200031.png)
+![](https://fabricate.hackclub-assets.com/3273a5c0904b704047130911bc1715b1addb98feab36ae67c0a4d0e15464eb9b/image-png/Screenshot%202026-12-12%20200103.png)
+
+**Total time spent: 1h**
